@@ -11,7 +11,7 @@ If the device is advertising MSD in both an advertising packet AND the scan resp
 #### iOS
 As of iOS 9, the two fields are concatenated and provide all the data from the device. [(from this post)](https://forums.developer.apple.com/thread/19060)
 
-Note: Unfortunately, iOS does not allow access to the raw bytes of the scan record.  If this was the case, all parsing would be performed Dart-side.
+_Note: Unfortunately, iOS does not allow access to the raw bytes of the scan record.  If this was the case, all parsing would be performed Dart-side._
 
 #### Android
 As of Android 21, the multiple instances of MSD are parsed separately and can be accessed with [ScanRecord#getManufacturerSpecificData()](https://developer.android.com/reference/android/bluetooth/le/ScanRecord#getManufacturerSpecificData())
