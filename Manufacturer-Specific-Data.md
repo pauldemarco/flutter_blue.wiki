@@ -6,7 +6,7 @@ From the spec:
 > other octets within the data shall be defined by the manufacturer specified by
 > the company identifier
 
-If the device has manufacturer specific data in both the advertising data (AD) AND the scan response data (SRD), Android and iOS behave differently:
+If the device has manufacturer specific data in both the advertising data (AD) and the scan response data (SRD), Android and iOS behave differently:
 
 #### iOS
 As of iOS 9, the two fields are concatenated and provide all the data from the device. [(from this post)](https://forums.developer.apple.com/thread/19060)
